@@ -1,0 +1,262 @@
+{
+  "schema_version": "1.0",
+  "package": {
+    "name": "ichava/icon-sets-healthicons",
+    "title": "Health Icons",
+    "description": "Health Icons, the free public-domain icon set for health projects: 776 icons in outline and filled at 48 px, and the 288 redrawn at 24 px.",
+    "keywords": [
+      "icons",
+      "svg",
+      "healthicons",
+      "health",
+      "medical",
+      "laravel"
+    ],
+    "version": "0.1.0",
+    "upstream_version": "3.1.0",
+    "type": "multi",
+    "kind": "icon",
+    "license": "MIT (code) / CC0-1.0 (icons)"
+  },
+  "metadata": {
+    "authors": [
+      {
+        "name": "Resolve to Save Lives and the Health Icons contributors",
+        "role": "Creator -- Health Icons",
+        "url": "https://github.com/resolvetosavelives/healthicons"
+      }
+    ],
+    "homepage": "https://healthicons.org",
+    "repository": "https://github.com/ichava/icon-sets-healthicons",
+    "data": {
+      "variants": {
+        "outline": {
+          "name": "Outline",
+          "slug": "outline",
+          "description": "Outline style, drawn on the 48 px grid",
+          "default": true,
+          "icon_suffix": "",
+          "display_order": 1,
+          "attributes": {},
+          "preview_icon": "blood-bag",
+          "color_scheme": "adaptive"
+        },
+        "filled": {
+          "name": "Filled",
+          "slug": "filled",
+          "description": "Filled style, drawn on the 48 px grid",
+          "default": false,
+          "icon_suffix": "",
+          "display_order": 2,
+          "attributes": {},
+          "preview_icon": "blood-bag",
+          "color_scheme": "adaptive"
+        },
+        "outline-24px": {
+          "name": "Outline 24 px",
+          "slug": "outline-24px",
+          "description": "Outline icons redrawn for 24 px, where upstream ships one",
+          "default": false,
+          "icon_suffix": "",
+          "display_order": 3,
+          "attributes": {},
+          "preview_icon": "blood-bag",
+          "color_scheme": "adaptive"
+        },
+        "filled-24px": {
+          "name": "Filled 24 px",
+          "slug": "filled-24px",
+          "description": "Filled icons redrawn for 24 px, where upstream ships one",
+          "default": false,
+          "icon_suffix": "",
+          "display_order": 4,
+          "attributes": {},
+          "preview_icon": "blood-bag",
+          "color_scheme": "adaptive"
+        }
+      },
+      "categories": {
+        "blood": {
+          "name": "Blood",
+          "description": "Health Icons' Blood category, as upstream groups it. A folder inside each variant.",
+          "sets": [
+            "blood"
+          ]
+        },
+        "body": {
+          "name": "Body",
+          "description": "Health Icons' Body category, as upstream groups it. A folder inside each variant.",
+          "sets": [
+            "body"
+          ]
+        },
+        "conditions": {
+          "name": "Conditions",
+          "description": "Health Icons' Conditions category, as upstream groups it. A folder inside each variant.",
+          "sets": [
+            "conditions"
+          ]
+        },
+        "contraceptives": {
+          "name": "Contraceptives",
+          "description": "Health Icons' Contraceptives category, as upstream groups it. A folder inside each variant.",
+          "sets": [
+            "contraceptives"
+          ]
+        },
+        "devices": {
+          "name": "Devices",
+          "description": "Health Icons' Devices category, as upstream groups it. A folder inside each variant.",
+          "sets": [
+            "devices"
+          ]
+        },
+        "diagnostics": {
+          "name": "Diagnostics",
+          "description": "Health Icons' Diagnostics category, as upstream groups it. A folder inside each variant.",
+          "sets": [
+            "diagnostics"
+          ]
+        },
+        "emotions": {
+          "name": "Emotions",
+          "description": "Health Icons' Emotions category, as upstream groups it. A folder inside each variant.",
+          "sets": [
+            "emotions"
+          ]
+        },
+        "exercise": {
+          "name": "Exercise",
+          "description": "Health Icons' Exercise category, as upstream groups it. A folder inside each variant.",
+          "sets": [
+            "exercise"
+          ]
+        },
+        "graphs": {
+          "name": "Graphs",
+          "description": "Health Icons' Graphs category, as upstream groups it. A folder inside each variant.",
+          "sets": [
+            "graphs"
+          ]
+        },
+        "medications": {
+          "name": "Medications",
+          "description": "Health Icons' Medications category, as upstream groups it. A folder inside each variant.",
+          "sets": [
+            "medications"
+          ]
+        },
+        "nutrition": {
+          "name": "Nutrition",
+          "description": "Health Icons' Nutrition category, as upstream groups it. A folder inside each variant.",
+          "sets": [
+            "nutrition"
+          ]
+        },
+        "objects": {
+          "name": "Objects",
+          "description": "Health Icons' Objects category, as upstream groups it. A folder inside each variant.",
+          "sets": [
+            "objects"
+          ]
+        },
+        "people": {
+          "name": "People",
+          "description": "Health Icons' People category, as upstream groups it. A folder inside each variant.",
+          "sets": [
+            "people"
+          ]
+        },
+        "places": {
+          "name": "Places",
+          "description": "Health Icons' Places category, as upstream groups it. A folder inside each variant.",
+          "sets": [
+            "places"
+          ]
+        },
+        "ppe": {
+          "name": "PPE",
+          "description": "Health Icons' PPE category, as upstream groups it. A folder inside each variant.",
+          "sets": [
+            "ppe"
+          ]
+        },
+        "shapes": {
+          "name": "Shapes",
+          "description": "Health Icons' Shapes category, as upstream groups it. A folder inside each variant.",
+          "sets": [
+            "shapes"
+          ]
+        },
+        "specialties": {
+          "name": "Specialties",
+          "description": "Health Icons' Specialties category, as upstream groups it. A folder inside each variant.",
+          "sets": [
+            "specialties"
+          ]
+        },
+        "symbols": {
+          "name": "Symbols",
+          "description": "Health Icons' Symbols category, as upstream groups it. A folder inside each variant.",
+          "sets": [
+            "symbols"
+          ]
+        },
+        "typography": {
+          "name": "Typography",
+          "description": "Health Icons' Typography category, as upstream groups it. A folder inside each variant.",
+          "sets": [
+            "typography"
+          ]
+        },
+        "vehicles": {
+          "name": "Vehicles",
+          "description": "Health Icons' Vehicles category, as upstream groups it. A folder inside each variant.",
+          "sets": [
+            "vehicles"
+          ]
+        },
+        "zoonoses": {
+          "name": "Zoonoses",
+          "description": "Health Icons' Zoonoses category, as upstream groups it. A folder inside each variant.",
+          "sets": [
+            "zoonoses"
+          ]
+        }
+      },
+      "kinds": {
+        "rules": []
+      },
+      "items": {}
+    }
+  },
+  "config": {
+    "icon_prefix": "healthicons"
+  },
+  "license": {
+    "spdx": "CC0-1.0",
+    "sha256": "d36196c6c2b0a983415778adddf81bfe63c51f408e707a36fa2b029d65e92d06",
+    "checked_at": "2026-11-26",
+    "file": "resources/assets/svg/licenses/healthicons/LICENSE",
+    "source": "https://github.com/resolvetosavelives/healthicons/blob/v3.1.0/LICENSE",
+    "read_from": "LICENSE in the npm package healthicons 3.1.0 (icons CC0-1.0; website code MIT)",
+    "attribution_required": false
+  },
+  "upstream": {
+    "source": {
+      "type": "npm",
+      "package": "healthicons",
+      "source_path": "public/icons/svg",
+      "_ref": "v3.1.0",
+      "_repository": "https://github.com/resolvetosavelives/healthicons"
+    },
+    "current_version": "3.1.0",
+    "version_check_url": "https://registry.npmjs.org/healthicons/latest",
+    "license": "CC0-1.0",
+    "update_command": {
+      "type": "recipe",
+      "recipe": "icon-sets-healthicons"
+    },
+    "_layout": "public/icons/svg/<style>/<category>/<name>.svg kept as files/<style>/<category>/<name>.svg, so the 21 upstream categories stay folders. Names are slugged (`blood-a_n` is `blood-a-n`, `A` is `a`); `typography/!` is renamed `exclamation-point`, its upstream title, because `!` slugs to nothing."
+  }
+}
