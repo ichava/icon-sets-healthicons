@@ -4,6 +4,8 @@ All notable changes to `ichava/icon-sets-healthicons` follow [Keep a Changelog](
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-11-30
+
 First release of `ichava/icon-sets-healthicons`. Health Icons moved here from `ichava/icon-sets-extras` (owner, 2026-11-26), as OpenMoji left the emoji pack: forward only, with no alias.
 
 ### Added
