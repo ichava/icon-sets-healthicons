@@ -1,9 +1,10 @@
 # ichava/icon-sets-healthicons
 
-[![Packagist](https://img.shields.io/packagist/v/ichava/icon-sets-healthicons)](https://packagist.org/packages/ichava/icon-sets-healthicons)
 [![Tests](https://github.com/ichava/icon-sets-healthicons/actions/workflows/tests.yml/badge.svg)](https://github.com/ichava/icon-sets-healthicons/actions/workflows/tests.yml)
 [![Static analysis](https://github.com/ichava/icon-sets-healthicons/actions/workflows/code-quality.yml/badge.svg)](https://github.com/ichava/icon-sets-healthicons/actions/workflows/code-quality.yml)
 [![License MIT and CC0-1.0](https://img.shields.io/badge/license-MIT%20code%20%7C%20CC0--1.0%20icons-blue.svg)](ATTRIBUTION.md)
+
+No registry badge: `ichava/icon-sets-healthicons` is not on Packagist, and installs come from the GitHub tags.
 
 The licence badge names both licences: the package code is MIT and the icons are CC0-1.0 (see [License](#license)).
 

@@ -16,3 +16,8 @@ First release of `ichava/icon-sets-healthicons`. Health Icons moved here from `i
 - **Licensing kept apart.** `LICENSE` is the MIT licence for the package code; the icons are CC0-1.0, with upstream's licence text (icons CC0, healthicons.org website code MIT) at `resources/assets/svg/licenses/healthicons/LICENSE` and the terms in `ATTRIBUTION.md`. `config.json` records the SPDX id, the SHA-256 and the date it was checked, and `AttributionTest` fails if the shipped text stops matching that hash.
 - **Upstream sync.** `.github/workflows/sync-upstream.yml` calls icon-sets-sync's reusable `sync-pack.yml`; the recipe is `config/icon-sets-healthicons.json` there.
 - **Tests:** the provider boots and registers the pack; the per-variant counts, the category folders and their labels, both enums and the SVG kind are pinned; an icon renders by variant, category and name; no SVG carries stray text; and the sibling, attribution, docs-shape, personal-contact, PHPStan-level, release-version, workflow-permission and sync-caller guards the other packs carry.
+
+### Changed
+
+- The README no longer shows a Packagist version badge. Packagist has no `ichava/icon-sets-healthicons`, so the badge rendered as "invalid" and claimed an install path that does not exist; a line under the badges says installs come from the GitHub tags.
+
