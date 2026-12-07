@@ -42,7 +42,7 @@ jobs:
     permissions:
       contents: read
       issues: write
-    uses: ichava/icon-sets-sync/.github/workflows/sync-pack.yml@20b0dc2e862799a9822ee34af9d8daf43ea7e846 # main, ichava/icon-sets-sync#129 (Health Icons recipe)
+    uses: ichava/icon-sets-sync/.github/workflows/sync-pack.yml@2197c188580c880920195a8ca631e2a6d224814d # main, ichava/icon-sets-sync#129 (Health Icons recipe)
     with:
       pack: ${{ github.event.repository.name }}
       toolkit-ref: 20b0dc2e862799a9822ee34af9d8daf43ea7e846
